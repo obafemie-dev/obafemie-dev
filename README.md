@@ -7,7 +7,7 @@
 - ☁️ Three years at **Google Cloud**, across Vertex AI, Cloud Natural Language and Cloud New User Experience.
 - 🎓 M.S. Computer Science, Artificial Intelligence, at Saint Louis University.
 - 🔬 Researching **citation provenance in retrieval-augmented generation (RAG)**: whether the citations a system shows you actually point at the source that produced the claim.
-- 🧪 Most recently: fine-tuning Gemini models with LoRA, and hybrid retrieval over pgvector.
+- 🧪 Hands-on with parameter-efficient fine-tuning using LoRA (Low-Rank Adaptation) and TensorFlow, and with hybrid retrieval over pgvector.
 - 💬 Ask me about retrieval systems, LLM tool routing, or shipping on a platform team.
 - 😄 Pronouns: he/him
 
