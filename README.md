@@ -36,13 +36,20 @@
 
 ## Projects
 
-**[rag-system](https://github.com/obafemie-dev/rag-system)**: hierarchical document processing, hybrid search over pgvector and full text merged by reciprocal rank fusion, and agentic query orchestration across semantic search, SQL and web search.
+- **[rag-system](https://github.com/obafemie-dev/rag-system)**<br>
+  Hierarchical document processing, with hybrid search over pgvector and full text merged by reciprocal rank fusion, and agentic query orchestration across semantic search, SQL and web search.<br>
+  `Python` `PostgreSQL` `pgvector` `LangChain`
 
-**[Deep-Doc-Analysis-with-MCP](https://github.com/obafemie-dev/Deep-Doc-Analysis-with-MCP)**: a Model Context Protocol server giving an LLM 26 tools over Excel workbooks: summary statistics, correlation and t-tests, outlier detection, time-series trends, pivot tables, charts and formula validation. FastAPI and FastMCP backend, React frontend, Docker Compose.
+- **[Deep-Doc-Analysis-with-MCP](https://github.com/obafemie-dev/Deep-Doc-Analysis-with-MCP)**<br>
+  A Model Context Protocol server giving an LLM 26 tools over Excel workbooks: summary statistics, correlation and t-tests, outlier detection, time-series trends, pivot tables, charts and formula validation.<br>
+  `Python` `FastAPI` `FastMCP` `React` `Docker`
 
-**ALK** (private, at [Wamiri](https://wamiri.com)): document intelligence and automation. Agentic tool routing across semantic search, SQL and web search, three LLM providers behind one orchestration layer, with citation controls on every answer.
+- **ALK** &nbsp;·&nbsp; private, at [Wamiri](https://wamiri.com)<br>
+  Document intelligence and automation. Agentic tool routing across semantic search, SQL and web search, three LLM providers behind one orchestration layer, with citation controls on every answer.<br>
+  `Python` `FastAPI` `PostgreSQL` `React`
 
-**Citation provenance in agentic RAG** (private, thesis research): a testbed for the question above, plus a survey of how 15 shipped RAG systems bind their citations.
+- **Citation provenance in agentic RAG** &nbsp;·&nbsp; private, thesis research<br>
+  A testbed for the question above, plus a survey of how 15 shipped RAG systems bind their citations.
 
 ## Connect
 
